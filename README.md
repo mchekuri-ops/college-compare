@@ -80,7 +80,7 @@ Example body for `POST /college`:
 
 ```json
 {
-  "name": "University of Maryland-College Park",
+  "name": "University of Maryland-College Park(UMD)",
   "state": "MD",
   "cost": 14296,
   "gradRate": 0.8837,
