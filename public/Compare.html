@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Colleges</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="Compare.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="Compare.html">Compare</a>
+        <a href="About.html">About</a>
+    </nav>
+
+    <main>
+        <h1>Compare Colleges</h1>
+
+        <form onsubmit="searchColleges(); return false;">
+            <label for="collegeName">College Name:</label>
+            <input type="text" id="collegeName" required>
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="message"></p>
+        <table id="searchTable"></table>
+
+        <h2>Saved Colleges</h2>
+        <canvas id="collegeChart"></canvas>
+    </main>
+</body>
+
+</html>
