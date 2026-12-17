@@ -8,7 +8,7 @@ async function loadSlides() {
     slides.textContent = colleges.message;
     return;
   }
-
+// Create a slide for each saved college
   colleges.forEach((college) => {
     const slide = document.createElement('div');
     slide.setAttribute('class', 'swiper-slide');
