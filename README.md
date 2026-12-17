@@ -6,7 +6,7 @@ By Manasa Chekuri and Siva Gotike
 
 College Compare helps students compare colleges in one place. Users can search for a college, see its yearly cost, graduation rate, and earnings, and save it to a chart. The data comes from the U.S. Department of Education's College Scorecard.
 
-Live site: ADD VERCEL LINK
+Live site: https://college-compare-fawn.vercel.app/  
 
 ## Target Browsers
 
